@@ -4,7 +4,7 @@ OttoScript is still in development, and I make no promises that everything below
 be exactly as shown (particularly in terms of syntax), but this example shows where OttoScript is going. 
 
 ```
-!include ../otto_globals.otto
+INCLUDE ../otto_globals.otto
 @home_mode = input_select.home_mode 
 
 AUTOMATION motion_lights_off (@trigger)
