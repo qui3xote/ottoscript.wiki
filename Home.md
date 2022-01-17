@@ -5,6 +5,7 @@ The goal of this wiki is to provide useful resources for Users & Developers of O
 What does the future hold? Where is OttoScript going?
 
 [What will 1.0 look like?](https://github.com/qui3xote/ottoscript/wiki/OttoScript-1.0-Vision)
+
 The (Loose) Roadmap
 
 
