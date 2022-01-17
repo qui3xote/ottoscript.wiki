@@ -24,7 +24,7 @@ WHEN kitchen.motion_sensors,
 
 ### Globals, Imports & Namespaces
 ```
-!include ../otto_globals.otto
+INCLUDE ../otto_globals.otto
 @home_mode = input_boolean.home_mode 
 ...
 IF @home_mode in ('guest', 'vacation')
